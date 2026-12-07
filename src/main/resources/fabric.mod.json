@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fbactors_horse_crowd",
+  "version": "${version}",
+  "name": "Flashback Actors Horse Crowd",
+  "description": "Generates crowds of Flashback Actors riding horses: count, formations, gaits, skins and equipment.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.compat.horsecrowd.HorseCrowdMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "fbactors": "*",
+    "flashback": "*"
+  }
+}
